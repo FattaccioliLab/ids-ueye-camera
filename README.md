@@ -60,9 +60,7 @@ ids-ueye-acquisition/
 ## Usage
 
 ```bash
-source ~/egit remote add origin https://github.com/FattaccioliLab/ids_uEye_camera.git
-git branch -M main
-git push -u origin mainnvs/camera/bin/activate
+source ~/envs/camera/bin/activate
 python main.py
 ```
 
